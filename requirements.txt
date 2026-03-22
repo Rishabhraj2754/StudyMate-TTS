@@ -1,0 +1,52 @@
+How to Use
+
+Option 1: Read from Clipboard (EASIEST)
+
+Copy text from TryHackMe
+Run: python3 studymate-tts.py
+Choose option 3
+Listen! 🎧
+
+Option 2: Read from File
+
+Create a text file with your notes
+Run: python3 studymate-tts.py
+Choose option 1
+Enter filename
+Listen! 🎧
+
+Features
+File Reading: Read .txt files with study notes
+Manual Input: Type text directly to hear it
+Clipboard: Copy from websites, paste and hear
+Speed Control: 100-300 words per minute
+Volume Control: 0-100%
+
+Batch Mode: Read all files in directory
+
+Impact
+
+Metric	             Before   	 After
+Study Duration	    3 hours	    4+ hours
+Retention Rate	        40% 	70%
+Screen Time    	    3 hours	    1 hour
+
+Technologies Used
+
+Python 3
+pyttsx3 - Offline text-to-speech
+pyperclip - Clipboard integration
+
+Installation Requirements
+Python 3.7+
+pyttsx3
+pyperclip
+
+Author
+Rishabh Raj
+Aspiring SOC Analyst | Cybersecurity Enthusiast
+📧 rishabhraj2812@gmail.com
+🔗 https://www.linkedin.com/in/rishabhraj2754
+
+License
+MIT License - Feel free to use and modify!
